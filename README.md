@@ -2,7 +2,6 @@
  
  
  Overview
-
 This project is a simple Windows Forms application built with C#.
 The program takes a text string and a number from the user, and when the Delete button is clicked, it removes the specified number of characters from the end of the string.
 The project demonstrates fundamental concepts of event-driven programming, input handling, and string manipulation.
